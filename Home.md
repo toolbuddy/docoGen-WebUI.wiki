@@ -1,9 +1,8 @@
-Welcome to the **docoGen-WebUI** wiki!
-
 [![npm version](https://badge.fury.io/js/docogen-webui.svg)](https://badge.fury.io/js/docogen-webui.svg)
 [![npm downloads](https://img.shields.io/npm/dm/docogen-webui.svg)](https://img.shields.io/npm/dm/docogen-webui.svg)
 [![](https://data.jsdelivr.com/v1/package/npm/docogen/badge)](https://www.jsdelivr.com/package/npm/docogen-webui)
 
+Welcome to the **docoGen-WebUI** wiki!
 **docoGen** is a document generation tool within your masterpiece.
 
 ## Introduction
