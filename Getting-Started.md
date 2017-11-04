@@ -30,6 +30,7 @@
     ```bash
     $ npm install docogen-webui --save
     ```
+
 ### Execution
 
 * Import the module in your code.
@@ -45,9 +46,9 @@
         console.log(msg);
     });
     ```
-    > * Using the file extension which named `.docogen`, and just store JSON format in it.
-    >   * These files treated as configuration dependency to your generated result.
-    >   * More information (Still working on it, see `./test/script/` to see current support)
+> Using the file extension which named `.docogen`, and just store JSON format in it.
+> * These files treated as configuration dependency to your generated result.
+> * More information (Still working on it, see `./demo/script/` to see current support)
 * Execution
     ```bash
     $ node yourcode.js
