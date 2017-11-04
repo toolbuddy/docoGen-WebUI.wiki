@@ -1,19 +1,19 @@
 ## Demo Screenshot
 
-![](https://imgur.com/O7okmWN)
+![](https://imgur.com/O7okmWN.png)
 
-![](https://imgur.com/C6DTTpl)
+![](https://imgur.com/C6DTTpl.png)
 
-![](https://imgur.com/6a7yP1y)
+![](https://imgur.com/6a7yP1y.png)
 
-![](https://imgur.com/0QvOqDi)
+![](https://imgur.com/0QvOqDi.png)
 
-![](https://imgur.com/8igw16B)
+![](https://imgur.com/8igw16B.png)
 
-![](https://imgur.com/jSyTxVx)
+![](https://imgur.com/jSyTxVx.png)
 
-![](https://imgur.com/Q2tlW3R)
+![](https://imgur.com/Q2tlW3R.png)
 
-![](https://imgur.com/jM2RXQC)
+![](https://imgur.com/jM2RXQC.png)
 
-![](https://imgur.com/31DcgMk)
+![](https://imgur.com/31DcgMk.png)
